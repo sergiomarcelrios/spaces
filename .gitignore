@@ -1,0 +1,12 @@
+.build/
+build/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+.DS_Store
+Tests/Visual/out/
+*.dmg
+Spaces.app
+NEEDS_ATTENTION.md
+Tests/soak-out/
